@@ -1,5 +1,37 @@
 [
   {
+    "id": "reg_jurovision_hotmail_com",
+    "name": "jurovision",
+    "age": 25,
+    "gender": "man",
+    "country": "Australia",
+    "countryFlag": "🇲🇰",
+    "location": "Local, Australia",
+    "distance": "2 kilometres away",
+    "bio": "Curious mind. Coffee enthusiast, occasional runner, and loves exploring new neighborhoods.",
+    "passions": [
+      "Faith",
+      "Family",
+      "Coffee",
+      "Travel",
+      "Tradition"
+    ],
+    "photos": [
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300"
+    ],
+    "song": "Golden Hour",
+    "artist": "Sloga Favorites",
+    "matchChance": 1,
+    "isNewlyRegistered": true,
+    "registeredAt": 1797225318879,
+    "chatReplies": [
+      "Hi! I just registered on Sloga from Local, Australia! Great to match with you! ✨",
+      "Thanks for reaching out! How is your week going? ☕",
+      "Let's definitely catch up for coffee soon! ❤️"
+    ]
+  },
+  {
     "id": "nikola",
     "name": "Nikola",
     "age": 28,
